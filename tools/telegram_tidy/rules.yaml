@@ -1,0 +1,223 @@
+# Приоритет: первое совпадение побеждает (сверху вниз).
+# Ваши вкладки: personal, dinpin, work ID, travel, news, unread (unread не трогаем).
+priority:
+  - rph
+  - noise
+  - crypto
+  - travel
+  - prices
+  - work
+  - dinpin
+  - personal
+
+protected_titles:
+  - unread
+
+folders:
+  rph:
+    title: "RPH"
+    emoticon: "🎧"
+    filter_id: null
+    auto_fill: true
+    title_aliases: ["rph", "Rph"]
+    patterns:
+      - "vinyl"
+      - "vynil"
+      - "vinil"
+      - "\\brph\\b"
+      - "vinyl.?daddy"
+      - "vynil.?daddy"
+      - "пластинк"
+      - "vinyl-avito"
+      - "халтур"
+      - "подработ"
+      - "side.?job"
+      - "freelance"
+      - "фриланс"
+      - "винил"
+      - "record.?store"
+      - "lp\\b"
+      - "джаз.?винил"
+      - "объявления.*vinyl"
+      - "vinyl.*watcher"
+
+  noise:
+    title: "noise"
+    emoticon: "🗑"
+    filter_id: 2
+    auto_fill: false
+    title_aliases: ["Шум", "Spam", "Мусор"]
+    mute: true
+    patterns:
+      - "казино"
+      - "ставк"
+      - "betting"
+      - "casino"
+      - "заработок без"
+      - "пассивн.*доход"
+      - "схем.*заработ"
+      - "розыгрыш"
+      - "giveaway"
+      - "промо(код)?"
+      - "реклама"
+      - "инфобиз"
+      - "курс.*скид"
+      - "вебинар"
+      - "mlm"
+      - "казино"
+      - "слот"
+      - "forex.*сигнал"
+      - "наставник"
+      - "марафон"
+      - "чат ботов"
+      - "взаимоподписк"
+
+  crypto:
+    title: "crypto"
+    emoticon: "₿"
+    filter_id: 3
+    auto_fill: false
+    title_aliases: ["Крипта", "Crypto"]
+    patterns:
+      - "крипт"
+      - "crypto"
+      - "bitcoin"
+      - "btc"
+      - "eth(ereum)?"
+      - "usdt"
+      - "toncoin"
+      - "\\bton\\b"
+      - "binance"
+      - "bybit"
+      - "okx"
+      - "airdrop"
+      - "web3"
+      - "defi"
+      - "nft"
+      - "токен"
+      - "блокчейн"
+      - "blockchain"
+      - "solana"
+      - "memecoin"
+      - "p2p.*крипт"
+
+  travel:
+    title: "travel"
+    emoticon: "✈️"
+    filter_id: 4
+    title_aliases: ["Путешествия", "Travel"]
+    patterns:
+      - "путешеств"
+      - "travel"
+      - "trip"
+      - "туризм"
+      - "виза"
+      - "visa"
+      - "relocation"
+      - "номад"
+      - "digital nomad"
+      - "эмиграц"
+      - "переезд"
+      - "отель"
+      - "авиабил"
+      - "перелёт"
+      - "трансфер"
+      - "экскурс"
+      - "таиланд"
+      - "thailand"
+      - "пхукет"
+      - "бали"
+      - "bali"
+      - "вьетнам"
+      - "vietnam"
+      - "турци"
+      - "turkey"
+      - "оаэ"
+      - "dubai"
+      - "дубай"
+      - "грузи"
+      - "georgia"
+      - "армени"
+      - "египет"
+      - "шри.?ланк"
+      - "европа.*чат"
+      - "страны.*чат"
+
+  prices:
+    title: "news"
+    emoticon: "💰"
+    filter_id: 5
+    title_aliases: ["News", "News 🗞️", "Прайсы", "Price", "Прайс"]
+    patterns:
+      - "прайс"
+      - "price"
+      - "цен[аы]"
+      - "поставщик"
+      - "опт"
+      - "wholesale"
+      - "pricespb"
+      - "bigbag"
+      - "technica"
+      - "apple.*price"
+      - "iphone.*price"
+      - "прайс.*лист"
+      - "price.*list"
+      - "deviceme"
+      - "gsm"
+      - "оптов"
+      - "курс.*долл"
+      - "курс.*usd"
+      - "наличи.*айфон"
+      - "proservice"
+      - "jcid"
+      - "программатор"
+
+  dinpin:
+    title: "dinpin"
+    emoticon: "💼"
+    filter_id: null
+    title_aliases: ["DinPin", "DINPIN"]
+    # Личные чаты по работе: people + те же work-паттерны (см. classify в organize.py)
+
+  personal:
+    title: "personal"
+    emoticon: "👤"
+    filter_id: null
+    auto_fill: true
+    contacts_only: true
+    contacts_filter: true
+    title_aliases: ["Personal", "Личное", "Личные"]
+
+  work:
+    title: "work ID"
+    emoticon: "🛠"
+    filter_id: null
+    title_aliases: ["Work", "work", "Работа", "Work ID ➿"]
+    patterns:
+      - "ayda"
+      - "айда"
+      - "avito"
+      - "авито"
+      - "deviceme"
+      - "device.?me"
+      - "сервер"
+      - "wp-"
+      - "битрикс"
+      - "мастерск"
+      - "ремонт"
+      - "склад"
+      - "офис"
+      - "клиент"
+      - "заказ"
+      - "логист"
+      - "курьер"
+      - "hostkey"
+      - "triggerclub"
+      - "avito_pushing"
+      - "piterletim"
+      - "мониторинг"
+      - "uptime"
+      - "grafana"
+      - "nginx"
+      - "docker"
+      - "backup"

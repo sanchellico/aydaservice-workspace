@@ -1,0 +1,8 @@
+.session/
+*.session
+*.session-journal
+data/audit.json
+data/plan.json
+overrides.json
+for_ex_*
+telegram_contacts.*

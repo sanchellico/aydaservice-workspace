@@ -1,0 +1,19 @@
+.env
+.env.*
+**/secrets/
+*.session
+config.json
+data/*.db
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Не бэкапить на GitHub (тяжёлое / легаси)
+archive-legacy-tmp-misc/
+
+# Telegram Tidy: персональные экспорты
+tools/telegram_tidy/data/for_ex_*
+tools/telegram_tidy/data/telegram_contacts.*
+tools/telegram_tidy/.session/
